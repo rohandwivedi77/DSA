@@ -77,4 +77,12 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/rohandwivedi77/DSA/tree/master/0011-container-with-most-water) |
+## Linked List
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/rohandwivedi77/DSA/tree/master/0707-design-linked-list) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/rohandwivedi77/DSA/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
