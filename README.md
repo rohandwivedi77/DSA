@@ -54,6 +54,7 @@
 | [0011-container-with-most-water](https://github.com/rohandwivedi77/DSA/tree/master/0011-container-with-most-water) |
 | [0088-merge-sorted-array](https://github.com/rohandwivedi77/DSA/tree/master/0088-merge-sorted-array) |
 | [0234-palindrome-linked-list](https://github.com/rohandwivedi77/DSA/tree/master/0234-palindrome-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/rohandwivedi77/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/rohandwivedi77/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/rohandwivedi77/DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/rohandwivedi77/DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -84,6 +85,7 @@
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/rohandwivedi77/DSA/tree/master/0234-palindrome-linked-list) |
 | [0707-design-linked-list](https://github.com/rohandwivedi77/DSA/tree/master/0707-design-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/rohandwivedi77/DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Design
 |  |
 | ------- |
