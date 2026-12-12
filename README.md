@@ -53,6 +53,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/rohandwivedi77/DSA/tree/master/0011-container-with-most-water) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/rohandwivedi77/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0088-merge-sorted-array](https://github.com/rohandwivedi77/DSA/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/rohandwivedi77/DSA/tree/master/0141-linked-list-cycle) |
 | [0234-palindrome-linked-list](https://github.com/rohandwivedi77/DSA/tree/master/0234-palindrome-linked-list) |
@@ -85,6 +86,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/rohandwivedi77/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/rohandwivedi77/DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/rohandwivedi77/DSA/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/rohandwivedi77/DSA/tree/master/0206-reverse-linked-list) |
