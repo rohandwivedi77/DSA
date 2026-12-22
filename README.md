@@ -41,6 +41,7 @@
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/rohandwivedi77/DSA/tree/master/1929-concatenation-of-array) |
+| [2181-merge-nodes-in-between-zeros](https://github.com/rohandwivedi77/DSA/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -94,6 +95,7 @@
 | [0328-odd-even-linked-list](https://github.com/rohandwivedi77/DSA/tree/master/0328-odd-even-linked-list) |
 | [0707-design-linked-list](https://github.com/rohandwivedi77/DSA/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/rohandwivedi77/DSA/tree/master/0876-middle-of-the-linked-list) |
+| [2181-merge-nodes-in-between-zeros](https://github.com/rohandwivedi77/DSA/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Design
 |  |
 | ------- |
